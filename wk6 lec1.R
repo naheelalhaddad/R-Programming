@@ -45,25 +45,3 @@ read.csv(path, header = TRUE, sep = ",", stringsAsFactors = FALSE)
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
