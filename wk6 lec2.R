@@ -23,7 +23,7 @@ nrow(df1)
 df1 = read_excel(example, sheet = 1, n_max = 5, col_names = FALSE) # Extract 5 rows + Assume the top row is not column headers
 df1
 
-df3 = read_excel(example, range = "A1:B5", col_names = TRUE)
+df3 = read_excel(example, range = "A1:B5", col_names = TRUE) # A1 and A2 are headers; since col_names is true, only the top 4 values are extracted
 df3
 dim(df3)
 
@@ -38,11 +38,11 @@ df5$hp
 # Changed the values in [hp]; if greater than 100 -> 1, else -> 0
 
 for(i in 1:32){
-if (df1[i,4] > 100){
-  df1[i,4] = 1
-}else{
-  df1[i,4] = 0
-}
+  if (df1[i,4] > 100){
+    df1[i,4] = 1
+  }else{
+    df1[i,4] = 0
+  }
 }
 
 # Count the time 6 appears in the dataframe
