@@ -25,7 +25,7 @@ df1
 
 df3 = read_excel(example, range = "A1:B5", col_names = TRUE) # A1 and A2 are headers; since col_names is true, only the top 4 values are extracted
 df3
-dim(df3)
+dim(df3) # Doesn't count headers
 
 df4 = read_excel(example, range = cell_rows(1:4)) # Extract 4 rows
 df4
