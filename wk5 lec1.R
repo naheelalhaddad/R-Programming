@@ -38,4 +38,3 @@ speed
 # head(scale(speed), 5) --> Only print the first 5 values
 
 quantile(speed) # 0%, 25%, 50%, 75%, 100%
-T
