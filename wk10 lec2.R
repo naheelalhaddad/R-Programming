@@ -6,7 +6,7 @@ sales_after = rnorm(7, mean = 50500, sd = 50)
 
 t.test(sales_before, sales_after, var.equal = TRUE) # Same Distribution
 
-# Assignment
+# Assignment (Naheel Al-Haddad - 202411124)
 books = rnorm(8, mean = 25, sd = 20)
 ai_tools = rnorm(8, mean = 27, sd = 20)
 
