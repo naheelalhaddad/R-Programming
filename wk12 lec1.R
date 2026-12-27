@@ -49,3 +49,11 @@ table3
 chisq.test(data$t_course, data$pass, correct = FALSE)
 # p-value = 0.03501 - The 2 values relate to each other (H1; reject H0)
 # Dependent - Course Taken & Passing grade are dependent
+
+data("mtcars")
+table4 = table(mtcars$carb, mtcars$cyl)
+table4
+
+chisq.test(mtcars$carb, mtcars$cyl)
+# p-value = 0.006632 - The 2 values relate to each other (H1; reject H0)
+# Dependent - Carb & cyl are dependent
